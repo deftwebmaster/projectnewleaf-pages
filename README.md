@@ -14,6 +14,8 @@ Open [the local homepage](http://127.0.0.1:8000/). Serve the site from the root 
 
 ## Cloudflare Pages
 
+The [`projectnewleaf-pages` Pages project](https://projectnewleaf-pages.pages.dev/) is connected to the [GitHub repository](https://github.com/deftwebmaster/projectnewleaf-pages). Cloudflare Pages is configured to deploy pushes to `main` to production. The canonical domain is `projectnewleaf.net`.
+
 ### Git integration
 
 1. Connect the repository in **Workers & Pages** and select the branch you want to publish.
