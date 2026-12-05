@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://projectnewleaf.net/sitemap.xml
